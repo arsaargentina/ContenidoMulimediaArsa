@@ -328,7 +328,8 @@
         "https://drive.google.com/file/d/10tREC1yAB5GOZ9tYCICm8w0w12s5gfLS/view?usp=drive_link",
         "https://drive.google.com/file/d/1DsXfOZc1U8wvzMYgw5XazgHv6MKBpV4E/view?usp=drive_link",
         "https://drive.google.com/file/d/1OrVXxY_8m6bXWYGNRh-1gQMTE5PPORma/view?usp=drive_link",
-        "https://drive.google.com/file/d/1cbmES3x8LEtsul_Cz5iJHt29RXS8as7X/view?usp=drive_link"
+        "https://drive.google.com/file/d/1cbmES3x8LEtsul_Cz5iJHt29RXS8as7X/view?usp=drive_link",
+        "https://drive.google.com/file/d/10NkjPYzVnPIUefzEWHO_XcV8ELx49SnC/view?usp=drive_link"
       ]
     },
     {
@@ -609,6 +610,7 @@
     "1DsXfOZc1U8wvzMYgw5XazgHv6MKBpV4E": "Generadores — Generación — Alquiler — Imagen 04",
     "1OrVXxY_8m6bXWYGNRh-1gQMTE5PPORma": "Generadores — Generación — Alquiler — Imagen general",
     "1cbmES3x8LEtsul_Cz5iJHt29RXS8as7X": "Reel_El_cuaderno_v2_celular",
+    "10NkjPYzVnPIUefzEWHO_XcV8ELx49SnC": "Reel_Una_sola_cosa_v2",
     "1pbGHx0whgX22I1VU98I7kb9wQIa1etPF": "DE-BUG — ARSA Generación — Folleto de impresión — Versión 01",
     "127RAlF6LEpF_t65d2p37KUkZ7p_M7P4V": "DE-BUG — ARSA Generación — Folleto de impresión — Versión 02",
     "1bOlLyDKcdRaN8kwuOtsT84m-RJWcPnex": "DE-BUG — ARSA Generación — Folleto WhatsApp",
@@ -880,6 +882,7 @@
     "1DsXfOZc1U8wvzMYgw5XazgHv6MKBpV4E": "image",
     "1OrVXxY_8m6bXWYGNRh-1gQMTE5PPORma": "image",
     "1cbmES3x8LEtsul_Cz5iJHt29RXS8as7X": "video",
+    "10NkjPYzVnPIUefzEWHO_XcV8ELx49SnC": "video",
     "1pbGHx0whgX22I1VU98I7kb9wQIa1etPF": "pdf",
     "127RAlF6LEpF_t65d2p37KUkZ7p_M7P4V": "pdf",
     "1bOlLyDKcdRaN8kwuOtsT84m-RJWcPnex": "pdf",
